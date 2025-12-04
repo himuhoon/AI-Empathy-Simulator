@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+onnxruntime
+opencv-python
+librosa
+torchaudio
+pydantic<2.0.0
+pydantic-settings
+numpy
+groq
+python-dotenv
+
